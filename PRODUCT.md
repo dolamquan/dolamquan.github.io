@@ -28,7 +28,7 @@ Research spans three threads that most applicants would not hold together: ML fo
 - Contact shown: email qldo@scu.edu, linkedin.com/in/do-quan0310, github.com/dolamquan. Phone number is NOT shown on the site.
 - CV download: `public/QuanDo_CV.pdf` is a copy of `Resume/QuanDo_MS_v4.pdf` (current CV as of 2026-12-08). Note: that PDF contains the phone number.
 - Headshot: user will supply; the site reserves a slot at `public/headshot.jpg`.
-- Undecided: final domain/host.
+- Hosted on GitHub Pages at https://dolamquan.github.io (Actions workflow `.github/workflows/deploy.yml`).
 
 ## Evidence on Hand
 
