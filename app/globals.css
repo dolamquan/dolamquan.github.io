@@ -923,6 +923,10 @@ main > section + section {
   font-style: normal;
 }
 
+.ref__body strong {
+  white-space: nowrap;
+}
+
 .ref__mark {
   margin-left: 0.05em;
   font-size: 0.75em;
