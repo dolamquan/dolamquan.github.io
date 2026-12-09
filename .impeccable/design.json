@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "title": "Design System: Quan Do",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Figure Paper", "canonical": "#fbfbf9", "tonalRamp": ["#22221f", "#3d3d39", "#5a5a55", "#7a7a74", "#9c9c96", "#c0c0ba", "#e3e3de", "#fbfbf9"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#141414", "tonalRamp": ["#141414", "#2e2e2e", "#4a4a4a", "#686868", "#888888", "#aaaaaa", "#cdcdcd", "#efefef"] },
+      "ink-2": { "role": "neutral", "displayName": "Ink 2", "canonical": "#4b5058", "tonalRamp": ["#1b1d21", "#33363c", "#4b5058", "#686d76", "#878c95", "#a8acb3", "#cbced3", "#eceef0"] },
+      "rule-soft": { "role": "neutral", "displayName": "Soft Rule", "canonical": "#c9ced6", "tonalRamp": ["#22262c", "#3b4048", "#565c66", "#737a85", "#929aa5", "#b1b8c2", "#c9ced6", "#eef0f3"] },
+      "grid": { "role": "neutral", "displayName": "Grid", "canonical": "#e4e9f0", "tonalRamp": ["#1f252e", "#38404b", "#535d6b", "#717c8b", "#909cab", "#b1bbc8", "#e4e9f0", "#f5f7fa"] },
+      "die-field": { "role": "neutral", "displayName": "Die Field", "canonical": "#f3f6fa", "tonalRamp": ["#1f252e", "#38404b", "#535d6b", "#717c8b", "#909cab", "#b8c2cf", "#dde3eb", "#f3f6fa"] },
+      "die": { "role": "primary", "displayName": "Die Blue", "canonical": "#2f6fdf", "tonalRamp": ["#0c1f45", "#143272", "#1f4fae", "#2f6fdf", "#6593e8", "#9db9f0", "#d5e1f8", "#e8effc"] },
+      "die-ink": { "role": "primary", "displayName": "Die Ink", "canonical": "#1f4fae", "tonalRamp": ["#0c1f45", "#143272", "#1f4fae", "#2f6fdf", "#6593e8", "#9db9f0", "#d5e1f8", "#e8effc"] },
+      "die-tint": { "role": "primary", "displayName": "Die Tint", "canonical": "#e8effc", "tonalRamp": ["#0c1f45", "#143272", "#1f4fae", "#2f6fdf", "#6593e8", "#9db9f0", "#d5e1f8", "#e8effc"] },
+      "die-tint-2": { "role": "primary", "displayName": "Die Tint Deep", "canonical": "#d5e1f8", "tonalRamp": ["#0c1f45", "#143272", "#1f4fae", "#2f6fdf", "#6593e8", "#9db9f0", "#d5e1f8", "#e8effc"] },
+      "signal": { "role": "secondary", "displayName": "Signal Orange", "canonical": "#e85d2a", "tonalRamp": ["#3d1405", "#6b240b", "#b3401a", "#e85d2a", "#ef8a63", "#f5b398", "#fad3c3", "#fde8de"] },
+      "signal-ink": { "role": "secondary", "displayName": "Signal Ink", "canonical": "#b3401a", "tonalRamp": ["#3d1405", "#6b240b", "#b3401a", "#e85d2a", "#ef8a63", "#f5b398", "#fad3c3", "#fde8de"] },
+      "signal-tint": { "role": "secondary", "displayName": "Signal Tint", "canonical": "#fde8de", "tonalRamp": ["#3d1405", "#6b240b", "#b3401a", "#e85d2a", "#ef8a63", "#f5b398", "#fad3c3", "#fde8de"] },
+      "offchip-rule": { "role": "neutral", "displayName": "Off-chip Rule", "canonical": "#3a3d42", "tonalRamp": ["#141518", "#26282c", "#3a3d42", "#55595f", "#73777e", "#94989e", "#b9bdc4", "#e0e2e5"] },
+      "offchip-muted": { "role": "neutral", "displayName": "Off-chip Muted", "canonical": "#b9bdc4", "tonalRamp": ["#141518", "#26282c", "#3a3d42", "#55595f", "#73777e", "#94989e", "#b9bdc4", "#e0e2e5"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The name as figure title and the Off-chip footer title only." },
+      "headline": { "displayName": "Headline", "purpose": "Section heads, ruled beneath with 2px ink." },
+      "title": { "displayName": "Title", "purpose": "Thread titles; org and school names at the same weight." },
+      "block-label": { "displayName": "Block Label", "purpose": "Labels inside die blocks." },
+      "body": { "displayName": "Body", "purpose": "Reading text, 64-80ch." },
+      "question": { "displayName": "Question", "purpose": "Italic research question leading each thread." },
+      "caption": { "displayName": "Caption", "purpose": "Fig. n. captions in ink-2." },
+      "label": { "displayName": "Label", "purpose": "Role titles, dates, part chips, table heads, bar labels." },
+      "identifier": { "displayName": "Identifier", "purpose": "Mono block codes, tags, section codes, measured values." }
+    },
+    "shadows": [
+      { "name": "active-block-lift", "value": "0 0 0 1px var(--signal), 0 10px 24px -14px rgba(179, 64, 26, 0.45)", "purpose": "Die block on hover or focus only; the system is otherwise flat." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "The single easing curve for every transition and the packet." },
+      { "name": "state-fast", "value": "160ms", "purpose": "Links, pins, buttons." },
+      { "name": "state-block", "value": "180ms", "purpose": "Die block border, ring, stub." },
+      { "name": "state-bus", "value": "220ms", "purpose": "Bus line lighting orange." },
+      { "name": "packet", "value": "2.4s once, 350ms after mount, transform translateX only", "purpose": "One coherence packet crosses the clipped bus on load; removed under reduced motion." }
+    ],
+    "breakpoints": [
+      { "name": "threads-collapse", "value": "1100px" },
+      { "name": "pins-above-die", "value": "900px" },
+      { "name": "single-column", "value": "720px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Die Block",
+      "kind": "custom",
+      "refersTo": "die-block",
+      "description": "A section drawn as a chip block with a mono identifier tab seated on its top border; lights orange when active.",
+      "html": "<a class=\"ds-blk\" href=\"#\"><span class=\"ds-blk__code\">Core 0</span><span class=\"ds-blk__label\">ML for Systems</span><span class=\"ds-blk__sub\">RL cache replacement · MESI</span><span class=\"ds-blk__parts\"><span class=\"ds-blk__part\">MESI directory</span><span class=\"ds-blk__part\">rl_mesi policy</span></span></a>",
+      "css": ".ds-blk { position: relative; display: flex; flex-direction: column; gap: 0.2rem; width: 280px; margin-top: 14px; padding: 1.1rem 1rem 0.95rem; border: 1.5px solid #141414; background: #e8effc; color: #141414; text-decoration: none; transition: border-color 180ms cubic-bezier(0.16,1,0.3,1), box-shadow 180ms cubic-bezier(0.16,1,0.3,1); } .ds-blk__code { position: absolute; top: -0.72rem; left: 0.75rem; padding: 0.05rem 0.4rem; border: 1.5px solid #141414; background: #fbfbf9; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.72rem; font-weight: 500; line-height: 1.3; color: #1f4fae; } .ds-blk__label { font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-stretch: 106%; font-size: 1.4rem; line-height: 1.1; letter-spacing: -0.01em; } .ds-blk__sub { font-family: 'Source Serif 4', Georgia, serif; font-size: 0.9rem; line-height: 1.35; color: #4b5058; } .ds-blk__parts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding-top: 0.9rem; } .ds-blk__part { padding: 0.4rem 0.5rem; border: 1px solid #141414; background: #fbfbf9; font-family: Archivo, sans-serif; font-size: 0.74rem; font-weight: 500; } .ds-blk:hover, .ds-blk:focus-visible { border-color: #e85d2a; box-shadow: 0 0 0 1px #e85d2a, 0 10px 24px -14px rgba(179,64,26,0.45); outline: none; } .ds-blk:hover .ds-blk__code, .ds-blk:focus-visible .ds-blk__code { color: #b3401a; border-color: #e85d2a; }"
+    },
+    {
+      "name": "Bus with Legend",
+      "kind": "custom",
+      "refersTo": "block-identifier",
+      "description": "The 6px interconnect with its Archivo legend tab; only 'Bus' is mono. Lights orange when any block is active.",
+      "html": "<div class=\"ds-bus\"><span class=\"ds-bus__label\"><span class=\"ds-bus__id\">Bus</span>coherent interconnect <span class=\"ds-bus__protocol\">build → verify → measure</span></span><span class=\"ds-bus__line\"></span></div>",
+      "css": ".ds-bus { position: relative; width: 420px; height: 64px; margin-top: 16px; } .ds-bus__line { position: absolute; left: 0; right: 0; top: 29px; height: 6px; background: #141414; transition: background-color 220ms cubic-bezier(0.16,1,0.3,1); } .ds-bus:hover .ds-bus__line { background: #e85d2a; } .ds-bus__label { position: absolute; top: -0.8rem; right: 1.5rem; padding: 0.15rem 0.7rem; background: #fbfbf9; border: 1.5px solid #141414; font-family: Archivo, sans-serif; font-size: 0.78rem; font-weight: 600; white-space: nowrap; } .ds-bus__id { margin-right: 0.35rem; font-family: 'JetBrains Mono', monospace; font-weight: 500; color: #1f4fae; } .ds-bus__protocol { margin-left: 0.4rem; font-weight: 400; color: #4b5058; }"
+    },
+    {
+      "name": "Primary Pin",
+      "kind": "button",
+      "refersTo": "pin-primary",
+      "description": "The CV download: an ink pad joined to the die by a 4px lead.",
+      "html": "<div class=\"ds-pin\"><span class=\"ds-pin__lead ds-pin__lead--primary\"></span><a class=\"ds-pin__pad ds-pin__pad--primary\" href=\"#\"><span class=\"ds-pin__label\">Download CV</span><span class=\"ds-pin__detail\">PDF</span></a></div>",
+      "css": ".ds-pin { display: flex; align-items: center; } .ds-pin__lead { width: 26px; height: 2px; background: #141414; flex: none; } .ds-pin__lead--primary { height: 4px; } .ds-pin__pad { display: flex; flex-direction: column; min-width: 13rem; padding: 0.55rem 0.9rem 0.6rem; border: 1.5px solid #141414; background: #fbfbf9; color: #141414; text-decoration: none; font-family: Archivo, sans-serif; transition: background-color 160ms cubic-bezier(0.16,1,0.3,1), color 160ms cubic-bezier(0.16,1,0.3,1), border-color 160ms cubic-bezier(0.16,1,0.3,1); } .ds-pin__pad--primary { background: #141414; color: #fbfbf9; padding-block: 0.8rem 0.85rem; } .ds-pin__label { font-weight: 700; font-size: 1.15rem; } .ds-pin__detail { font-size: 0.8rem; color: #c4c8cf; } .ds-pin__pad--primary:hover { background: #e85d2a; border-color: #e85d2a; color: #141414; } .ds-pin__pad--primary:hover .ds-pin__detail { color: #141414; } .ds-pin__pad:focus-visible { outline: 2px solid #e85d2a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Pin",
+      "kind": "button",
+      "refersTo": "pin",
+      "description": "Email, GitHub, LinkedIn pads on 2px leads; hover to signal tint.",
+      "html": "<div class=\"ds-pin2\"><span class=\"ds-pin2__lead\"></span><a class=\"ds-pin2__pad\" href=\"#\"><span class=\"ds-pin2__label\">Email</span><span class=\"ds-pin2__detail\">qldo@scu.edu</span></a></div>",
+      "css": ".ds-pin2 { display: flex; align-items: center; } .ds-pin2__lead { width: 26px; height: 2px; background: #141414; flex: none; } .ds-pin2__pad { display: flex; flex-direction: column; min-width: 13rem; padding: 0.55rem 0.9rem 0.6rem; border: 1.5px solid #141414; background: #fbfbf9; color: #141414; text-decoration: none; font-family: Archivo, sans-serif; transition: background-color 160ms cubic-bezier(0.16,1,0.3,1), border-color 160ms cubic-bezier(0.16,1,0.3,1); } .ds-pin2__label { font-weight: 700; font-size: 1rem; } .ds-pin2__detail { font-size: 0.8rem; color: #4b5058; } .ds-pin2__pad:hover { border-color: #e85d2a; background: #fde8de; } .ds-pin2__pad:focus-visible { outline: 2px solid #e85d2a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Thread Tag",
+      "kind": "chip",
+      "refersTo": "thread-tag",
+      "description": "Mono cross-reference to a chip block atop each research thread; signal tint when targeted.",
+      "html": "<p class=\"ds-tag\">Core 0</p>",
+      "css": ".ds-tag { display: inline-block; margin: 0; padding: 0.2rem 0.55rem; border: 1.5px solid #141414; background: #e8effc; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.78rem; font-weight: 500; transition: background-color 160ms cubic-bezier(0.16,1,0.3,1); } .ds-tag:hover { background: #fde8de; border-color: #e85d2a; }"
+    },
+    {
+      "name": "Sub-figure with Bar",
+      "kind": "card",
+      "refersTo": "subfigure",
+      "description": "Paper figure box holding a measured bar and a Fig. n. caption.",
+      "html": "<figure class=\"ds-fig\"><div class=\"ds-bar__label\">Statement recall <span class=\"ds-bar__note\">best models</span></div><div class=\"ds-bar__track\"><span class=\"ds-bar__fill\" style=\"width:94.3%\"></span><span class=\"ds-bar__value\">94.3%</span></div><figcaption class=\"ds-fig__cap\"><b class=\"ds-fig__no\">Fig. 3.</b> Four frontier LLMs, 50 human-annotated stories.</figcaption></figure>",
+      "css": ".ds-fig { margin: 0; width: 360px; padding: 1rem; border: 1.5px solid #141414; background: #fbfbf9; } .ds-bar__label { font-family: Archivo, sans-serif; font-size: 0.85rem; font-weight: 600; } .ds-bar__note { font-weight: 400; color: #4b5058; } .ds-bar__track { display: grid; grid-template-columns: minmax(0,1fr) 3.6rem; align-items: center; gap: 0.6rem; margin-top: 0.35rem; } .ds-bar__fill { display: block; height: 20px; background: #2f6fdf; border: 1.5px solid #141414; } .ds-bar__value { font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; font-variant-numeric: tabular-nums; text-align: right; } .ds-fig__cap { margin-top: 0.9rem; font-family: 'Source Serif 4', Georgia, serif; font-size: 0.88rem; line-height: 1.5; color: #4b5058; } .ds-fig__no { font-family: Archivo, sans-serif; font-weight: 700; color: #141414; }"
+    },
+    {
+      "name": "Top Navigation",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Sticky bar on 94% paper; nav links take a 2px signal underline on hover.",
+      "html": "<header class=\"ds-top\"><a class=\"ds-top__mark\" href=\"#\">Quan Do</a><nav class=\"ds-top__nav\"><a href=\"#\">Research</a><a href=\"#\">Manuscripts</a><a href=\"#\">Education</a><a href=\"#\">Contact</a></nav></header>",
+      "css": ".ds-top { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 0.85rem 1.5rem; background: rgba(251,251,249,0.94); border-bottom: 1px solid #c9ced6; font-family: Archivo, sans-serif; } .ds-top a { color: #141414; } .ds-top__mark { font-weight: 800; font-stretch: 112%; letter-spacing: -0.01em; text-decoration: none; } .ds-top__nav { display: flex; gap: 0.25rem 1.4rem; font-size: 0.9rem; font-weight: 500; } .ds-top__nav a { text-decoration: none; padding-block: 0.25rem; border-bottom: 2px solid transparent; transition: border-color 160ms cubic-bezier(0.16,1,0.3,1); } .ds-top__nav a:hover { border-bottom-color: #e85d2a; } .ds-top a:focus-visible { outline: 2px solid #e85d2a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Off-chip Buttons",
+      "kind": "button",
+      "refersTo": "button-offchip-primary",
+      "description": "Square paper-bordered buttons used only on the ink footer band.",
+      "html": "<div class=\"ds-foot\"><a class=\"ds-btn ds-btn--primary\" href=\"#\">Download CV (PDF)</a><a class=\"ds-btn\" href=\"#\">GitHub</a></div>",
+      "css": ".ds-foot { display: flex; gap: 0.75rem; padding: 1.5rem; background: #141414; } .ds-btn { display: inline-block; padding: 0.7rem 1.15rem; border: 1.5px solid #fbfbf9; color: #fbfbf9; font-family: Archivo, sans-serif; font-weight: 600; text-decoration: none; transition: background-color 160ms cubic-bezier(0.16,1,0.3,1), color 160ms cubic-bezier(0.16,1,0.3,1), border-color 160ms cubic-bezier(0.16,1,0.3,1); } .ds-btn:hover { border-color: #e85d2a; color: #e85d2a; } .ds-btn--primary { background: #fbfbf9; color: #141414; } .ds-btn--primary:hover { background: #e85d2a; color: #141414; } .ds-btn:focus-visible { outline: 2px solid #e85d2a; outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Annotated Die",
+    "overview": "The site is one textbook figure of a multicore chip, then the chapter that explains it. Everything is drawn, not decorated: black 1.5px linework on white figure paper, a pale blue-gray engineering grid inside the die, flat die-blue fills on the blocks, and a single signal orange that exists only to show the live datapath, hover, focus, and selection. Depth is carried by line weight and tint, never by soft cards.\n\nDensity is that of a well-set textbook page: generous margins around a dense, labeled figure, then long-form serif reading with Archivo heads and numbered \"Fig. n.\" captions. The figure vocabulary (blocks, identifiers seated in borders, stubs into a bus, pins with leads) is reused at every scale below the hero, so sub-figures, stage diagrams, bar charts, and list markers all read as parts of the same drawing.\n\nThe world rejects the al-folio arrangement (headshot left, bio right, news list) and anything rounded, glossy, or gradient-washed.",
+    "keyCharacteristics": [
+      "Square corners everywhere; line weight (1px / 1.5px / 2px / 6px) is the hierarchy.",
+      "One accent, orange, reserved for state and the active path.",
+      "Three faces with strict jobs: Archivo draws, Source Serif 4 reads, JetBrains Mono identifies.",
+      "Captions in \"Fig. n.\" form with the number set in bold Archivo.",
+      "Motion is a single 2.4s packet on load plus 160-220ms state transitions on one ease-out curve."
+    ],
+    "rules": [
+      { "name": "The One Signal Rule", "body": "Orange means \"this is the live path\": state, focus, selection, the active datapath, and hot elements in figures. Never use it as a static decorative fill, heading color, or brand wash.", "section": "colors" },
+      { "name": "The Fill-Means-Silicon Rule", "body": "Blue tints fill things that are on the die (cores, cache, stages, nodes); paper fills things at its boundary (I/O, pins, identifiers, figures). Choose the fill by where the element sits in the drawing.", "section": "colors" },
+      { "name": "The Mono-Is-Evidence Rule", "body": "JetBrains Mono is only for strings that are literally identifiers or measured values (a block code, a percentage, a GPA). Prose, headings, and labels never go mono; the bus legend sets only \"Bus\" in mono and the rest in Archivo.", "section": "typography" },
+      { "name": "The Fig. n. Rule", "body": "Every figure carries a numbered caption, \"Fig. n.\" in bold Archivo followed by a serif sentence that states what is shown and one real fact.", "section": "typography" },
+      { "name": "The Flat-At-Rest Rule", "body": "Nothing casts a shadow at rest. Elevation appears only on an active block, and only in signal orange.", "section": "elevation" },
+      { "name": "The Drawn-Not-Styled Rule", "body": "New elements are built from line, box, tab, stub, and lead. If a shape could not appear in a textbook block diagram, it does not belong.", "section": "shapes" }
+    ],
+    "dos": [
+      "Do draw every new container as a square 1.5px ink box on paper or a die tint, chosen by the Fill-Means-Silicon Rule.",
+      "Do seat identifiers as mono tabs across a box's top border, and only when the string is a real identifier.",
+      "Do caption every figure \"Fig. n.\" with a bold Archivo number and a serif sentence containing a real fact.",
+      "Do keep orange to state, focus, selection, and the active path; use signal-ink for orange text on paper.",
+      "Do use the single ease-out curve (cubic-bezier(0.16, 1, 0.3, 1)) at 160-220ms for state, and animate motion through transform only.",
+      "Do honor prefers-reduced-motion by removing the packet and transitions."
+    ],
+    "donts": [
+      "Don't round corners or add drop shadows at rest.",
+      "Don't set prose, headings, or labels in JetBrains Mono.",
+      "Don't use orange as a static fill, heading color, or background wash.",
+      "Don't add uppercase tracked labels above headings; the only uppercase tracked text is the course-group column head in Education.",
+      "Don't revert to the headshot-left, bio-right, news-list academic layout."
+    ]
+  }
+}

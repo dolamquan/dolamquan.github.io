@@ -1,0 +1,125 @@
+{
+  "title": "Choose the visual world for your site",
+  "question": "The roll assigned the Research Transit Map. Keep it, take my pick or the standard academic page, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Research Transit Map",
+      "kicker": "THE ROLL",
+      "lineage": "Vignelli's 1972 NYC subway diagram and enamel station signage",
+      "thesis": "Your work drawn as a transit system: three research lines plus a community line, every project a station, interchanges where the threads meet.",
+      "palette": ["#f7f7f4", "#141414", "#d7261e", "#0b5cad", "#1a8a4a", "#f2a900"],
+      "materials": ["enamel station signage", "printed transit diagram", "45-degree route geometry"],
+      "viewport": "A white map ground with a black station-sign band naming you; the four lines run left to right through 2024 to 2027, stations labeled, a 'you are here' disc on the M.S. application; CV and email sit as sign plates you can click.",
+      "risk": "Becomes a gimmick if the map is decorative; it must be the working navigation into each project.",
+      "raised": [
+        {"from": "design-canon-breton-ornament-program", "raise": "Every station gets a fixed code (S1, E2, R1...) used as the index across map, detail entries and CV links, like numbered plates."},
+        {"from": "graphic-worlds-publishing-busytown-cross-section", "raise": "Every station carries a small label at one constant size with a hairline leader, so nothing on the map is unlabeled."},
+        {"from": "dream-surreal-impossible-worlds-alphabet-storm", "raise": "Line names are set at platform-sign scale and carry the section structure, not decoration."},
+        {"from": "signals-instruments-darkroom-safelight-bay", "raise": "Stations stay in strict chronological order; status (done, ongoing, in preparation) is a fixed station state, never fudged."}
+      ]
+    },
+    {
+      "id": "model-pick",
+      "label": "Microarchitecture Block Diagram",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Hennessy & Patterson textbook figures and die-shot annotations",
+      "thesis": "The page drawn as an annotated multicore block diagram: cores, caches and a directory become your research, evaluation and community blocks.",
+      "palette": ["#fbfaf6", "#1c1c1c", "#2f6fdf", "#e85d2a"],
+      "materials": ["technical figure linework", "labeled blocks and buses", "figure captions"],
+      "viewport": "A large figure of the chip with your name as the figure title; each block is a link that opens into its section.",
+      "risk": "Familiar to architecture faculty, opaque to LLM and ethics readers; the metaphor favors one of three threads."
+    },
+    {
+      "id": "dream-surreal-impossible-worlds-alphabet-storm",
+      "label": "Alphabet Storm",
+      "verdict": "declined",
+      "lineage": "surreal typographic weather",
+      "thesis": "Letters condense into words and break into weather.",
+      "palette": ["#ffffff", "#0d0d0d", "#c0c4c8"],
+      "materials": ["monumental grotesk", "procedural particles"],
+      "viewport": "Your name forming out of letter-weather.",
+      "case": "Loses both axes: faculty skim for facts, and weathered text fights scanning.",
+      "kept": "Type at structural scale carrying sections.",
+      "risk": "Spectacle over substance for an admissions reader.",
+      "hero": "https://impeccable.style/worlds/cards/dream-surreal-impossible-worlds-alphabet-storm-hero.webp"
+    },
+    {
+      "id": "reefs-bioluminescent-nocturnal-chromatophore-skin-language",
+      "label": "Chromatophore Skin",
+      "verdict": "declined",
+      "lineage": "cephalopod signaling",
+      "thesis": "A living skin that signals by pattern.",
+      "palette": ["#efe6d6", "#7a3b26", "#2fb5a5"],
+      "materials": ["cellular shader", "variable weight type"],
+      "viewport": "A pattern field reacting to the cursor.",
+      "case": "Loses both axes: no link to your fields, heavy GPU cost for a CV site.",
+      "kept": "State shown directly on the surface (ongoing vs done).",
+      "risk": "Unrelated to the work."
+    },
+    {
+      "id": "signals-instruments-darkroom-safelight-bay",
+      "label": "Darkroom Safelight",
+      "verdict": "declined",
+      "lineage": "photographic printing darkroom",
+      "thesis": "Work developing slowly under amber light.",
+      "palette": ["#c8661f", "#1a1a1a", "#d9d4cc"],
+      "materials": ["safelight amber", "test strips"],
+      "viewport": "Your portrait developing in a tray.",
+      "case": "Loses both axes: slow reveal delays a skimming reader.",
+      "kept": "Fixed station order and honest status.",
+      "risk": "Mood over information."
+    },
+    {
+      "id": "medium-native-ebru-floated-pigment",
+      "label": "Ebru Marbling",
+      "verdict": "declined",
+      "lineage": "floated-pigment marbling",
+      "thesis": "Every mark made by moving liquid.",
+      "palette": ["#f1ead9", "#1f3f73", "#b8362c"],
+      "materials": ["fluid simulation", "sized paper"],
+      "viewport": "A marbled bath with your name combed in.",
+      "case": "Loses both axes: craft world unrelated to systems or AI research.",
+      "kept": "One surface, one continuous composition.",
+      "risk": "Decorative."
+    },
+    {
+      "id": "graphic-worlds-publishing-busytown-cross-section",
+      "label": "Busytown Cutaway",
+      "verdict": "declined",
+      "lineage": "children's cutaway picture books",
+      "thesis": "A cutaway town where every worker is mid-task and labeled.",
+      "palette": ["#fffdf6", "#c8372d", "#f4c430", "#4c9a3f"],
+      "materials": ["gouache flats", "small printed labels"],
+      "viewport": "A cutaway lab with you at each desk.",
+      "case": "Loses both axes: a children's register undercuts a grad application.",
+      "kept": "Every object labeled at one constant size.",
+      "risk": "Childish tone."
+    },
+    {
+      "id": "design-canon-breton-ornament-program",
+      "label": "Breton Ornament Plates",
+      "verdict": "declined",
+      "lineage": "regional ornament plate books",
+      "thesis": "A numbered plate book of repeatable units.",
+      "palette": ["#5d6670", "#e9e1cf", "#9c2f2a"],
+      "materials": ["plate stock", "keyline units"],
+      "viewport": "Plate 1: your work as ornament units.",
+      "case": "Loses both axes: ornament assembly has no tie to your research.",
+      "kept": "Numbered units as a consistent index.",
+      "risk": "Ornamental."
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "buildPath": {"value": "code", "toggle": false},
+  "canon": true,
+  "canonCard": {
+    "label": "The standard academic homepage",
+    "thesis": "Photo, short bio, news, publications, CV link, executed impeccably.",
+    "palette": ["#ffffff", "#1a1a1a", "#8c1515"],
+    "materials": ["clean single column", "headshot", "publication list"],
+    "viewport": "Headshot beside a bio paragraph, links below, then news and publications.",
+    "risk": "Looks like every other applicant's al-folio page."
+  },
+  "steer": true
+}
