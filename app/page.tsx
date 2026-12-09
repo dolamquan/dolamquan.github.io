@@ -181,10 +181,16 @@ export default function Home() {
                   {m.authors.map((a, j) => (
                     <span key={a}>
                       {a === "Quan Do" ? <strong>{a}</strong> : a}
+                      {m.equalContribution && <sup className="ref__mark">*</sup>}
                       {j < m.authors.length - 1 ? ", " : ". "}
                     </span>
                   ))}
                   <cite>&ldquo;{m.title}.&rdquo;</cite> <em className="ref__note">{m.note}</em>
+                  {m.equalContribution && (
+                    <span className="ref__equal">
+                      <sup className="ref__mark">*</sup>Equal contribution (co-first authors).
+                    </span>
+                  )}
                 </span>
               </li>
             ))}

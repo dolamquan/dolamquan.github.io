@@ -214,7 +214,15 @@ export const THREADS: Thread[] = [
   },
 ];
 
-export const MANUSCRIPTS = [
+export type Manuscript = {
+  authors: string[];
+  title: string;
+  note: string;
+  // True when every listed author contributed equally (co-first authors).
+  equalContribution?: boolean;
+};
+
+export const MANUSCRIPTS: Manuscript[] = [
   {
     authors: ["Andrew Vattuone", "Ryan Vattuone", "Quan Do", "Radhika Grover"],
     title:
@@ -224,9 +232,10 @@ export const MANUSCRIPTS = [
   {
     authors: ["Subramaniam Vincent", "Takaaki Kobayashi", "Suha Zariya", "Aasshka Vasudev", "Quan Do"],
     title: "Benchmarking LLMs for Journalistic Source Annotation",
-    note: "Working title. In preparation, 2027.",
+    note: "Working title. In preparation, for submission February 2027.",
+    equalContribution: true,
   },
-] as const;
+];
 
 export const EDUCATION = {
   school: "Santa Clara University",

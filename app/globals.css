@@ -923,6 +923,20 @@ main > section + section {
   font-style: normal;
 }
 
+.ref__mark {
+  margin-left: 0.05em;
+  font-size: 0.75em;
+  line-height: 0;
+  color: var(--die-ink);
+}
+
+.ref__equal {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.9rem;
+  color: var(--ink-2);
+}
+
 .ref__note {
   color: var(--ink-2);
 }

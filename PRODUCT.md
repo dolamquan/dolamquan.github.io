@@ -34,7 +34,7 @@ Research spans three threads that most applicants would not hold together: ML fo
 
 Source: `Graduate Application/Resume/QuanDo_MS_v4.pdf`, SoP draft, contribution essay.
 - Manuscript [1]: Andrew Vattuone, Ryan Vattuone, Quan Do, Radhika Grover. "Coherence-Aware Reinforcement Learning Cache Replacement for Multicore Private Caches" (working title), in preparation 2027.
-- Manuscript [2]: Subramaniam Vincent, Takaaki Kobayashi, Suha Zariya, Aasshka Vasudev, Quan Do. "Benchmarking LLMs for Journalistic Source Annotation" (working title), in preparation 2027.
+- Manuscript [2]: Subramaniam Vincent, Takaaki Kobayashi, Suha Zariya, Aasshka Vasudev, Quan Do. "Benchmarking LLMs for Journalistic Source Annotation" (working title), in preparation, for submission February 2027. All five authors are marked * equal contribution (co-first authors).
 - Education also includes Stanford University, Undergraduate Summer Visitor (non-degree), Summer 2024: GPA 3.85, CS 109 and CS 161, 10 units.
 - Projects: Far from Help (CSEN 281 wildfire capstone, Dec 2026: PR-AUC 0.198, 7.8× random, ROC-AUC 0.863, 2.1× more large fires avoided); Agent Control Tower (Oct 2026).
 - Metrics that may be quoted: 94.3% statement recall, 95.6% precision, ≤1.8-pt run-to-run SD, 50 stories / 1,049 source rows, justification agreement 48.3% → 53.1%, 653 tests / 14,348 assertions, 24-case validation suite, 3 ordering races, 14 SPEC CPU2017 workloads, 17 API routes, 528-outlet typology, 100+ websites, 5+ policy briefs, team of 5 engineers, 122 tests, 30+ students/quarter, 50+ first-year students. GPA 3.886. Tau Beta Pi, University Honors Program.
