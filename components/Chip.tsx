@@ -14,7 +14,7 @@ import {
 const CORE_PARTS: Partial<Record<BlockId, [string, string]>> = {
   core0: ["MESI directory", "rl_mesi policy"],
   core1: ["50-story benchmark", "Evaluator audit"],
-  core2: ["Kite reranking", "Crawler opt-out audit"],
+  core2: ["Kite reranking", "Publisher-mix audit"],
 };
 
 const TOP_ROW: BlockId[] = ["core0", "core1", "core2"];
